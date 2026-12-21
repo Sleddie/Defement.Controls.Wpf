@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net5.0;netcoreapp3.0;netcoreapp1.0;net45</TargetFrameworks>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <UseWPF>true</UseWPF>
+    <Version>0.0.0</Version>
+    <Authors>Sleddie</Authors>
+    <Copyright>Copyright (c) 2026 Sleddie</Copyright>
+    <PackageReadmeFile></PackageReadmeFile>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+    <RepositoryUrl>https://github.com/Sleddie/Defement.Controls.Wpf</RepositoryUrl>
+    <Description></Description>
+    <PackageReleaseNotes></PackageReleaseNotes>
+    <PackageTags>defement;wpf;control;windows;desktop-app</PackageTags>
+  </PropertyGroup>
+
+</Project>
