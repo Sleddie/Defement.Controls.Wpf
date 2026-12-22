@@ -1,0 +1,24 @@
+<UserControl x:Class="Defement.Controls.Wpf.DialogControl.ConfirmationControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Defement.Controls.Wpf.DialogControl"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <local:BoolToGridLengthConverter x:Key="BoolToWidth"/>
+    </UserControl.Resources>
+        <DockPanel>
+            <Grid DockPanel.Dock="Bottom" DataContext="{Binding RelativeSource={RelativeSource AncestorType={x:Type local:ConfirmationControl}}}" Margin="8,0,8,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition x:Name="_yesButtonColumn"/>
+                    <ColumnDefinition x:Name="_noButtonColumn"/>
+                    <ColumnDefinition x:Name="_cancelButtonColumn" Width="{Binding WithCancelButton, Converter={StaticResource BoolToWidth}}"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="_yesButton" Grid.Column="0" Content="{Binding YesButton, RelativeSource={RelativeSource AncestorType={x:Type local:ConfirmationControl}}}" Margin="8" Click="YesButton_Click"/>
+                <Button x:Name="_noButton" Grid.Column="1" Content="{Binding NoButton, RelativeSource={RelativeSource AncestorType={x:Type local:ConfirmationControl}}}" Margin="8" Click="NoButton_Click"/>
+                <Button x:Name="_cancelButton" Grid.Column="2" Content="{Binding CancelButton, RelativeSource={RelativeSource AncestorType={x:Type local:ConfirmationControl}}}" Margin="8" Click="CancelButton_Click"/>
+            </Grid>
+            <TextBlock x:Name="_questionTextBlock" Text="{Binding Question, RelativeSource={RelativeSource AncestorType={x:Type local:ConfirmationControl}}}" Margin="16,16,16,8" TextAlignment="Center" TextWrapping="Wrap"/>
+        </DockPanel>
+</UserControl>
