@@ -1,0 +1,13 @@
+<Window x:Class="Defement.Controls.Wpf.DialogWindow.ConfirmationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:control="clr-namespace:Defement.Controls.Wpf.DialogControl"
+        mc:Ignorable="d"
+        WindowStyle="None" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" SizeToContent="WidthAndHeight" MaxWidth="640">
+    <DockPanel>
+        <TextBlock x:Name="_captionTextBlock" DockPanel.Dock="Top" Text="{Binding Caption, ElementName=_rootControl}" TextAlignment="Center" Padding="6"/>
+        <control:ConfirmationControl x:Name="_rootControl" Margin="6,0,6,6"/>
+    </DockPanel>
+</Window>
