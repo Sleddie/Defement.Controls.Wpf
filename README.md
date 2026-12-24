@@ -15,6 +15,7 @@ Window:
 
 ### Target frameworks:
 
+- .NET Framework 4.5
 - .NET Core 3.0
 - .NET 5.0 (Windows)
 - .NET 10.0 (Windows)

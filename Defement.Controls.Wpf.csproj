@@ -15,6 +15,7 @@
     <RepositoryUrl>https://github.com/Sleddie/Defement.Controls.Wpf</RepositoryUrl>
     <Description>Provides sets of controls and windows for WPF projects.</Description>
     <PackageReleaseNotes># v0.2.0
+.NET Framework 4.5 as supported target framework.
 Added new control: AdvancedTabControl.</PackageReleaseNotes>
     <PackageTags>defement;wpf;control;windows;desktop-app</PackageTags>
   </PropertyGroup>
