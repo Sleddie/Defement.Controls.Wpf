@@ -91,26 +91,6 @@ namespace Defement.Controls.Wpf.AdvancedControl
 
             IsHandlersEnabled = false;
             ModuleWindow ??= new AdvancedTabItemWindow(this);
-            //Window mainWindow = Window.GetWindow(ParentControl);
-            //Window moduleWindow = new()
-            //{
-            //    Content = Content,
-            //    Title = HeaderText,
-            //    Owner = mainWindow,
-            //    Tag = Tag
-            //};
-
-            //if (App.GetDynamicResource("DefaultWindowStyle", out Style? windowDefaultStyle))
-            //    moduleWindow.Style = windowDefaultStyle;
-
-            //if (moduleWindow.Content is UserControl userControl
-            //    && App.GetDynamicResource("UserControlWindowStyle", out Style? userControlWindowDefaultStyle))
-            //    userControl.Style = userControlWindowDefaultStyle;
-
-            //moduleWindow.PreviewKeyDown += ModuleWindow_PreviewKeyDown;
-            //moduleWindow.KeyUp += ModuleWindow_KeyUp;
-            //moduleWindow.Closing += ModuleWindow_Closing;
-            //ParentControl.Items.Remove(this);
             ModuleWindow.Show();
             IsHandlersEnabled = true;
         }
@@ -144,51 +124,6 @@ namespace Defement.Controls.Wpf.AdvancedControl
 
             MouseButtonAction(e);
         }
-
-        //private void ModuleWindow_PreviewKeyDown(object sender, KeyEventArgs e)
-        //{
-        //    if (!IsHandlersEnabled
-        //        || sender is not Window moduleWindow
-        //        || moduleWindow.Owner is not MainWindow appMainWindow)
-        //        return;
-
-        //    e.Handled = appMainWindow.CheckShortcut(e.Key, Keyboard.Modifiers);
-        //}
-
-        //private void ModuleWindow_KeyUp(object sender, KeyEventArgs e)
-        //{
-        //    if (!IsHandlersEnabled
-        //        || sender is not Window moduleWindow
-        //        || moduleWindow.Owner is not MainWindow appMainWindow)
-        //        return;
-
-        //    appMainWindow.InvokeCurrentShortcut();
-        //}
-
-        //private void ModuleWindow_Closing(object? sender, CancelEventArgs e)
-        //{
-        //    if (!IsHandlersEnabled
-        //        || ParentControl is null
-        //        || sender is not Window moduleWindow)
-        //        return;
-
-        //    IsHandlersEnabled = false;
-        //    AdvancedTabItem tab = new()
-        //    {
-        //        Content = moduleWindow.Content,
-        //        HeaderText = moduleWindow.Title,
-        //        Tag = moduleWindow.Tag
-        //    };
-
-        //    if (tab.Content is UserControl userControl
-        //        && App.GetDynamicResource("UserControlStyle", out Style? userControlDefaultStyle))
-        //        userControl.Style = userControlDefaultStyle;
-
-        //    ParentControl.Items.Add(tab);
-        //    tab.Focus();
-        //    ParentControl.Focus();
-        //    IsHandlersEnabled = true;
-        //}
 
         private void TabItem_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
         {
