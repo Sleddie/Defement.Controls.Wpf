@@ -18,10 +18,16 @@ namespace Defement.Controls.Wpf.AdvancedControl
         }
 
         [Browsable(false)]
-        public AdvancedTabItem? TabItem { get; private set; }
+        public
+#if NETCOREAPP3_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER
+            AdvancedTabItem?
+#else
+            AdvancedTabItem
+#endif
+            TabItem { get; private set; }
 
         [Browsable(false)]
-        internal object? InnerContent
+        internal object InnerContent
         {
             get => Content;
             private set => Content = value;
@@ -132,7 +138,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
             //shortcutsOwnerWindow.InvokeCurrentShortcut();
         }
 
-        private void ModuleWindow_Closing(object? sender, CancelEventArgs e)
+        private void ModuleWindow_Closing(object sender, CancelEventArgs e)
         {
             if (!IsHandlersEnabled
                 || TabItem is null

@@ -1,7 +1,3 @@
-#if NETCOREAPP3_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER
-#nullable enable
-#endif
-
 using System;
 using System.Collections.Specialized;
 using System.ComponentModel;
@@ -13,7 +9,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
     public partial class AdvancedTabControl : TabControl
     {
         [Browsable(false)]
-        internal TabItem? HoldingTab { get; set; }
+        internal TabItem HoldingTab { get; set; }
 
         public bool SwitchTab(bool next)
         {
@@ -81,7 +77,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
             }
             catch (Exception) { }
 
-            foreach (AdvancedTabItem? tab in Items)
+            foreach (AdvancedTabItem tab in Items)
             {
                 if (tab is null)
                     continue;

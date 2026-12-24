@@ -21,10 +21,17 @@ namespace Defement.Controls.Wpf.AdvancedControl
         }
 
         [Browsable(false)]
-        public AdvancedTabItemWindow? ModuleWindow { get; private set; }
+        public
+#if NETCOREAPP3_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER
+            AdvancedTabItemWindow?
+#else
+            AdvancedTabItemWindow
+#endif
+            ModuleWindow
+        { get; private set; }
 
         [Browsable(false)]
-        internal AdvancedTabControl? ParentControl { get; set; }
+        internal AdvancedTabControl ParentControl { get; set; }
 
         [Browsable(true)]
         [Category("Appearance")]
@@ -69,7 +76,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
             if (ParentControl is null)
                 return;
 
-            foreach (AdvancedTabItem? tab in ParentControl.Items)
+            foreach (AdvancedTabItem tab in ParentControl.Items)
             {
                 if (tab is null)
                     continue;
@@ -90,7 +97,10 @@ namespace Defement.Controls.Wpf.AdvancedControl
                 return;
 
             IsHandlersEnabled = false;
-            ModuleWindow ??= new AdvancedTabItemWindow(this);
+
+            if (ModuleWindow is null)
+                ModuleWindow = new AdvancedTabItemWindow(this);
+
             ModuleWindow.Show();
             IsHandlersEnabled = true;
         }

@@ -85,12 +85,19 @@ namespace Defement.Controls.Wpf.DialogWindow
 
         private void ConfirmationControl_ResultReceived(object sender, RoutedEventArgs e)
         {
-            DialogResult = Result switch
+            switch (Result)
             {
-                ConfirmationStatus.No => false,
-                ConfirmationStatus.Yes => true,
-                _ => null
-            };
+                case ConfirmationStatus.No:
+                    DialogResult = false;
+                    break;
+                case ConfirmationStatus.Yes:
+                    DialogResult = true;
+                    break;
+                default:
+                    DialogResult = null;
+                    break;
+            }
+
             OnResultReceived(e);
             Close();
         }

@@ -1,7 +1,3 @@
-#if NETCOREAPP3_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER
-#nullable enable
-#endif
-
 using System;
 using System.Windows.Input;
 
@@ -116,17 +112,17 @@ namespace Defement.Controls.Wpf.AdvancedControl
             return digitKey;
         }
 
-        private void TabSwitchShortcut_Invoked(bool toNext, object? sender, EventArgs e)
+        private void TabSwitchShortcut_Invoked(bool toNext, object sender, EventArgs e)
         {
             SwitchTab(toNext);
         }
 
-        private void TabSwitchShortcut_Invoked(int tabIndex, object? sender, EventArgs e)
+        private void TabSwitchShortcut_Invoked(int tabIndex, object sender, EventArgs e)
         {
             SwitchTab(tabIndex);
         }
 
-        private void TabOpenWindowShortcut_Invoked(int tabIndex, object? sender, EventArgs e)
+        private void TabOpenWindowShortcut_Invoked(int tabIndex, object sender, EventArgs e)
         {
             OpenTabInWindow(tabIndex);
         }
