@@ -92,6 +92,7 @@ namespace Defement.Controls.Wpf.DialogWindow
                 _ => null
             };
             OnResultReceived(e);
+            Close();
         }
     }
 }
