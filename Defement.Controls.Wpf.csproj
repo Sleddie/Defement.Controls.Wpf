@@ -5,7 +5,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <UseWPF>true</UseWPF>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Authors>Sleddie</Authors>
     <Copyright>Copyright (c) 2026 Sleddie</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -14,8 +14,8 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Sleddie/Defement.Controls.Wpf</RepositoryUrl>
     <Description>Provides sets of controls and windows for WPF projects.</Description>
-    <PackageReleaseNotes># v0.1.0
-Includes ConfirmationControl and ConfirmationWindow.</PackageReleaseNotes>
+    <PackageReleaseNotes># v0.2.0
+Added new control: AdvancedTabControl.</PackageReleaseNotes>
     <PackageTags>defement;wpf;control;windows;desktop-app</PackageTags>
   </PropertyGroup>
 
