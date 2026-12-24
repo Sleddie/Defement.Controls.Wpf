@@ -2,9 +2,10 @@
 
 Provides ~~sets of controls and windows~~ for WPF projects.  
 
-### v0.1.0
+### v0.2.0
 
-Control:
+Controls:
+- `AdvancedTabControl` with movable `AdvancedTabItem`s which can be open in separate `AdvancedTabItemWindow`  
 - `ConfirmationControl`  
 
 Window:
