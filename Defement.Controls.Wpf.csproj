@@ -21,6 +21,10 @@ Added new control: AdvancedTabControl.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Defement.Shortcuts" Version="1.1.0" />
+  </ItemGroup>
+  
+  <ItemGroup>
     <None Include="README.md">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
