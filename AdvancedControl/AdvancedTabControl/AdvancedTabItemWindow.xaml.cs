@@ -100,40 +100,36 @@ namespace Defement.Controls.Wpf.AdvancedControl
 
         private void ModuleWindow_PreviewKeyDown(object sender, KeyEventArgs e)
         {
-            // todo: add ShortcutDictionaryLibrary (doesn't exists) package reference
-
             if (!IsHandlersEnabled
                 || !(sender is Window moduleWindow))
-                //    || !(moduleWindow.Owner is IShortcutsOwner))
+                || !(moduleWindow.Owner is IShortcutsOwner))
                 return;
 
-            //do
-            //{
-            //    moduleWindow = moduleWindow.Owner;
-            //} while (moduleWindow.Owner is IShortcutsOwner);
+            do
+            {
+                moduleWindow = moduleWindow.Owner;
+            } while (moduleWindow.Owner is IShortcutsOwner);
 
-            //if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
-            //    return;
+            if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
+                return;
 
             //e.Handled = shortcutsOwnerWindow.CheckShortcut(e.Key, Keyboard.Modifiers);
         }
 
         private void ModuleWindow_KeyUp(object sender, KeyEventArgs e)
         {
-            // todo: add ShortcutDictionaryLibrary (doesn't exists) package reference
-
             if (!IsHandlersEnabled
-                || !(sender is Window moduleWindow))
-                //    || !(moduleWindow.Owner is IShortcutsOwner))
+                || !(sender is Window moduleWindow)
+                || !(moduleWindow.Owner is IShortcutsOwner))
                 return;
 
-            //do
-            //{
-            //    moduleWindow = moduleWindow.Owner;
-            //} while (moduleWindow.Owner is IShortcutsOwner);
+            do
+            {
+                moduleWindow = moduleWindow.Owner;
+            } while (moduleWindow.Owner is IShortcutsOwner);
 
-            //if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
-            //    return;
+            if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
+                return;
 
             //shortcutsOwnerWindow.InvokeCurrentShortcut();
         }
