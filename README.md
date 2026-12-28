@@ -7,7 +7,7 @@ Controls:
 - `ConfirmationControl`  
 - `ShortcutDictionaryControl`  
 
-Window:
+Windows:
 - `ConfirmationWindow`  
 - `ShortcutDictionaryWindow`  
 
