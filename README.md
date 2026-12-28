@@ -1,15 +1,15 @@
 # Defement.Controls.Wpf
 
-Provides ~~sets of controls and windows~~ for WPF projects.  
-
-### v0.2.0
+Provides sets of controls and windows for WPF projects.  
 
 Controls:
 - `AdvancedTabControl` with movable `AdvancedTabItem`s which can be open in separate `AdvancedTabItemWindow`  
 - `ConfirmationControl`  
+- `ShortcutDictionaryControl`  
 
 Window:
 - `ConfirmationWindow`  
+- `ShortcutDictionaryWindow`  
 
 ---
 
