@@ -2,6 +2,7 @@
 #nullable enable
 #endif
 
+using Defement.Shortcuts;
 using System.ComponentModel;
 using System.Windows;
 using System.Windows.Input;
@@ -101,7 +102,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
         private void ModuleWindow_PreviewKeyDown(object sender, KeyEventArgs e)
         {
             if (!IsHandlersEnabled
-                || !(sender is Window moduleWindow))
+                || !(sender is Window moduleWindow)
                 || !(moduleWindow.Owner is IShortcutsOwner))
                 return;
 
