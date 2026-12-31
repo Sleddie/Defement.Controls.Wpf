@@ -6,7 +6,7 @@ using System.ComponentModel;
 using System.Windows.Controls;
 using System.Windows.Input;
 
-namespace Defement.Controls.Wpf.AdvancedControl
+namespace Defement.Controls.Wpf
 {
     public class AdvancedTabItem : TabItem
     {

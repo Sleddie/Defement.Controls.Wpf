@@ -1,7 +1,7 @@
 using Defement.Shortcuts;
 using System;
 
-namespace Defement.Controls.Wpf.AdvancedControl
+namespace Defement.Controls.Wpf
 {
     public partial class AdvancedTabControl : IShortcutsOwner
     {

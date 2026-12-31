@@ -4,7 +4,7 @@ using System.ComponentModel;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace Defement.Controls.Wpf.AdvancedControl
+namespace Defement.Controls.Wpf
 {
     public partial class AdvancedTabControl : TabControl
     {
