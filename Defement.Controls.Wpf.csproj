@@ -5,7 +5,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <UseWPF>true</UseWPF>
-    <Version>0.3.0</Version>
+    <Version>0.4.0</Version>
     <Authors>Sleddie</Authors>
     <Copyright>Copyright (c) 2026 Sleddie</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -14,9 +14,10 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Sleddie/Defement.Controls.Wpf</RepositoryUrl>
     <Description>Provides sets of controls and windows for WPF projects.</Description>
-    <PackageReleaseNotes># v0.3.0
-Added new elements: `ShortcutDictionaryControl` and `ShortcutDictionaryWindow`
-Shortcuts implemented for `AdvancedTabControl`.</PackageReleaseNotes>
+    <PackageReleaseNotes># v0.4.0
+Update for Defement.Shortcuts new version 1.2.0.
+`WinKeyToInputKeyConverter` defines extension methods to convert WPF key types (`Key` and `ModifierKeys` to Defement.Shortcuts types (InputKey and InputModifierKey).
+`AdvancedTabItemWindow` can be triggerred on key shortcut defined by the window`.Owner`.</PackageReleaseNotes>
     <PackageTags>defement;wpf;control;windows;desktop-app</PackageTags>
   </PropertyGroup>
 
