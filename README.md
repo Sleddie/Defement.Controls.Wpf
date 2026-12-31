@@ -11,6 +11,9 @@ Windows:
 - `ConfirmationWindow`  
 - `ShortcutDictionaryWindow`  
 
+Misc.:
+- `WinKeyToInputKeyConverter` to convert WPF key type (`System.Windows.Input.Key` and `System.Windows.Input.ModifierKeys`) to Defement.Shortcuts key type (`InputKey` and `InputModifierKey`)  
+
 ---
 
 ### Target frameworks:
