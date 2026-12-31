@@ -5,9 +5,9 @@
 using Defement.Shortcuts;
 using System.Windows.Controls;
 
-namespace Defement.Controls.Wpf.DialogControl
+namespace Defement.Controls.Wpf
 {
-    /// <summary></summary>
+    /// <summary>Represents a control that expose shortcuts of the app.</summary>
     public partial class ShortcutDictionaryControl : UserControl
     {
         private ShortcutDictionary _dictionary;
