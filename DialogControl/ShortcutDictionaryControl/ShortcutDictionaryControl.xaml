@@ -9,7 +9,7 @@
         <ListView.View>
             <GridView>
                 <GridViewColumn Header="Действие" DisplayMemberBinding="{Binding Description}"/>
-                <GridViewColumn Header="Сочетание клавиш" DisplayMemberBinding="{Binding KeyShortcutString}"/>
+                <GridViewColumn Header="Сочетание клавиш" DisplayMemberBinding="{Binding KeyShortcutSymbolicString}"/>
             </GridView>
         </ListView.View>
     </ListView>

@@ -114,7 +114,9 @@ namespace Defement.Controls.Wpf.AdvancedControl
             if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
                 return;
 
-            //e.Handled = shortcutsOwnerWindow.CheckShortcut(e.Key, Keyboard.Modifiers);
+            e.Handled = shortcutsOwnerWindow.CheckKeyShortcut(
+                e.Key.ToInputKey(),
+                Keyboard.Modifiers.ToInputModifierKey());
         }
 
         private void ModuleWindow_KeyUp(object sender, KeyEventArgs e)
@@ -132,7 +134,7 @@ namespace Defement.Controls.Wpf.AdvancedControl
             if (!(moduleWindow is IShortcutsOwner shortcutsOwnerWindow))
                 return;
 
-            //shortcutsOwnerWindow.InvokeCurrentShortcut();
+            shortcutsOwnerWindow.InvokeCurrentKeyShortcut();
         }
 
         private void ModuleWindow_Closing(object sender, CancelEventArgs e)

@@ -21,7 +21,7 @@ Shortcuts implemented for `AdvancedTabControl`.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Defement.Shortcuts" Version="1.1.0" />
+    <PackageReference Include="Defement.Shortcuts" Version="1.2.0" />
   </ItemGroup>
   
   <ItemGroup>

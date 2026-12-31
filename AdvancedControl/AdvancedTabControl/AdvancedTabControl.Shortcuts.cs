@@ -5,15 +5,42 @@ namespace Defement.Controls.Wpf.AdvancedControl
 {
     public partial class AdvancedTabControl : IShortcutsOwner
     {
-        private ShortcutDictionary _shortcuts;
+        private ShortcutsOwner _shortcutsOwner;
 
-        public ShortcutDictionary GetShortcuts()
+        private ShortcutsOwner ShortcutsOwnerInstance
         {
-            if (_shortcuts is null)
-                _shortcuts = CreateShortcuts();
+            get
+            {
+                if (_shortcutsOwner is null)
+                    _shortcutsOwner = new ShortcutsOwner(CreateShortcuts());
 
-            return _shortcuts;
+                return _shortcutsOwner;
+            }
         }
+
+        /// <inheritdoc/>
+        public ShortcutDictionary GetShortcuts() =>
+            ShortcutsOwnerInstance.GetShortcuts();
+
+        /// <inheritdoc/>
+        public bool CheckKeyShortcut(InputKey key, InputModifierKey modifiers) =>
+            ShortcutsOwnerInstance.CheckKeyShortcut(key, modifiers);
+
+        /// <inheritdoc/>
+        public bool CheckKeyShortcut(InputKeyShortcut keyShortcut) =>
+            ShortcutsOwnerInstance.CheckKeyShortcut(keyShortcut);
+
+        /// <inheritdoc/>
+        public void InvokeCurrentKeyShortcut() =>
+            ShortcutsOwnerInstance.InvokeCurrentKeyShortcut();
+
+        /// <inheritdoc/>
+        public bool InvokeKeyShortcut(InputKey key, InputModifierKey modifiers) =>
+            ShortcutsOwnerInstance.InvokeKeyShortcut(key, modifiers);
+
+        /// <inheritdoc/>
+        public bool InvokeKeyShortcut(InputKeyShortcut keyShortcut)=>
+            ShortcutsOwnerInstance.InvokeKeyShortcut(keyShortcut);
 
         private ShortcutDictionary CreateShortcuts()
         {
@@ -119,17 +146,17 @@ namespace Defement.Controls.Wpf.AdvancedControl
             return digitKey;
         }
 
-        private void TabSwitchShortcut_Invoked(bool toNext, object sender, EventArgs e)
+        private void TabSwitchShortcut_Invoked(bool toNext, object sender, ShortcutInvokedEventArgs e)
         {
             SwitchTab(toNext);
         }
 
-        private void TabSwitchShortcut_Invoked(int tabIndex, object sender, EventArgs e)
+        private void TabSwitchShortcut_Invoked(int tabIndex, object sender, ShortcutInvokedEventArgs e)
         {
             SwitchTab(tabIndex);
         }
 
-        private void TabOpenWindowShortcut_Invoked(int tabIndex, object sender, EventArgs e)
+        private void TabOpenWindowShortcut_Invoked(int tabIndex, object sender, ShortcutInvokedEventArgs e)
         {
             OpenTabInWindow(tabIndex);
         }
