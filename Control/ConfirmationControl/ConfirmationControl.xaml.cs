@@ -2,7 +2,7 @@ using System.ComponentModel;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace Defement.Controls.Wpf.DialogControl
+namespace Defement.Controls.Wpf
 {
     public partial class ConfirmationControl : UserControl, IConfirmationControl
     {

@@ -3,7 +3,7 @@ using System.Globalization;
 using System.Windows;
 using System.Windows.Data;
 
-namespace Defement.Controls.Wpf.DialogControl
+namespace Defement.Controls.Wpf
 {
     public class BoolToGridLengthConverter : IValueConverter
     {

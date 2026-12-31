@@ -1,6 +1,6 @@
 using System.Windows;
 
-namespace Defement.Controls.Wpf.DialogControl
+namespace Defement.Controls.Wpf
 {
     public partial class ConfirmationControl
     {

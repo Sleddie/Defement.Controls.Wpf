@@ -1,4 +1,4 @@
-namespace Defement.Controls.Wpf.DialogControl
+namespace Defement.Controls.Wpf
 {
     public enum ConfirmationStatus
     {
