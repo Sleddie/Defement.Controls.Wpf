@@ -1,4 +1,3 @@
-using Defement.Controls.Wpf.DialogControl;
 using System.ComponentModel;
 using System.Windows;
 
