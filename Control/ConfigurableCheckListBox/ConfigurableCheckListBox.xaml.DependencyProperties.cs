@@ -39,7 +39,7 @@ namespace Defement.Controls.Wpf
                 nameof(IsCheckedAll),
                 typeof(bool?),
                 typeof(ConfigurableCheckListBox),
-                new PropertyMetadata(null));
+                new PropertyMetadata(false));
 
         private static void OnItemsSourceChanged(DependencyObject d, DependencyPropertyChangedEventArgs e) =>
             (d as ConfigurableCheckListBox)?.UpdateItemsSource(e.NewValue as IEnumerable, false, false);
